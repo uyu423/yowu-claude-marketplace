@@ -9,14 +9,6 @@
     },
     "plugins": [
         {
-            "name": "yowu-wikijs-plugin",
-            "source": "./plugins/yowu-wikijs-plugin",
-            "description": "wiki.yowu.dev WikiJS 지식 관리 플러그인 (WikiJS MCP 통합)",
-            "version": "1.0.0",
-            "keywords": ["wikijs", "knowledge-management", "mcp"],
-            "category": "productivity"
-        },
-        {
             "name": "yowu-wiki-plugin",
             "source": "./plugins/yowu-wiki-plugin",
             "description": "어느 프로젝트에서든 요우데브위키(wiki.yowu.dev)의 글을 찾고 쓰고 고친다. 규칙은 uyu423/dev-wiki 저장소의 것을 읽어서 쓴다.",

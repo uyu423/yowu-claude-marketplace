@@ -1,5 +1,7 @@
 # yowu-wikijs-plugin
 
+> **더 쓰지 않는다.** 2027-01-02에 wiki.yowu.dev가 Wiki.js에서 [Astro 사이트](https://github.com/uyu423/dev-wiki)로 바뀌었다. 이 플러그인으로 쓴 글은 사이트에 나오지 않는다. [yowu-wiki-plugin](../yowu-wiki-plugin/README.md)을 쓴다.
+
 wiki.yowu.dev WikiJS 지식 관리 플러그인. WikiJS MCP(`@yowu-dev/requarks-wiki-mcp`)를 통한 검색, 생성, 수정, 삭제 + 자동 경로 분류, 관련 문서 링킹.
 
 ## 기능
